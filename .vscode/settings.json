@@ -1,4 +1,58 @@
 {
+  "[css]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "Vue.volar"
+  },
   "editor.defaultFormatter": "oxc.oxc-vscode",
-  "editor.formatOnSave": true
+  "editor.formatOnSave": true,
+  "editor.minimap.showSlider": "always",
+  "editor.minimap.size": "fit",
+  "editor.rulers": [80],
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "extensions.ignoreRecommendations": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.openRepositoryInParentFolders": "never",
+  "github.copilot.enable": {
+    "*": false,
+    "markdown": false,
+    "plaintext": false,
+    "scminput": false,
+    "typescript": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "js/ts.format.semicolons": "remove",
+  "js/ts.preferences.organizeImports": {
+    "caseSensitivity": "caseInsensitive",
+    "unicodeCollation": "ordinal"
+  },
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "playwright.reuseBrowser": false,
+  "playwright.runGlobalSetupOnEachRun": false,
+  "playwright.showTrace": true,
+  "workbench.colorTheme": "Flatland Monokai",
+  "workbench.externalBrowser": "firefox",
+  "workbench.secondarySideBar.showLabels": false
 }
